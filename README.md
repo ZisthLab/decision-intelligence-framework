@@ -1,2 +1,2 @@
-# decision-intelligence-framework
-Developed by Zisth Lab https://zisth.org
+# Start UP ! 
+Developed by  https://zisth.org
